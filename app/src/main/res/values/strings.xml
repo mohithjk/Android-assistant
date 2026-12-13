@@ -1,0 +1,6 @@
+<resources>
+    <string name="app_name">Momo AI</string>
+    <string name="tile_talk_to_momo">Talk to Momo</string>
+    <string name="accessibility_description">Allows Momo AI to read visible screen context and perform navigation or click actions on your behalf.</string>
+    <string name="widget_description">Quick launch Momo AI voice assistant</string>
+</resources>
